@@ -1,17 +1,17 @@
 {
       "@context": {
         "@version": 1.1,
-        "EnderecoCredential": "https://injibr.github.io/inji-did/contexts/endereco/v1#EnderecoCredential",
-        "logradouro": "https://injibr.github.io/inji-did/contexts/endereco/v1#logradouro",
-        "numero": "https://injibr.github.io/inji-did/contexts/endereco/v1#numero",
-        "bairro": "https://injibr.github.io/inji-did/contexts/endereco/v1#bairro",
-        "municipio": "https://injibr.github.io/inji-did/contexts/endereco/v1#municipio",
-        "complemento": "https://injibr.github.io/inji-did/contexts/endereco/v1#complemento",
-        "uf": "https://injibr.github.io/inji-did/contexts/endereco/v1#uf",
-        "cep": "https://injibr.github.io/inji-did/contexts/endereco/v1#cep",
-        "latitude": "https://injibr.github.io/inji-did/contexts/endereco/v1#latitude",
-        "longitude": "https://injibr.github.io/inji-did/contexts/endereco/v1#longitude",
-        "pinbr": "https://injibr.github.io/inji-did/contexts/endereco/v1#pinbr",
-        "dataAtualizacao": "https://injibr.github.io/inji-did/contexts/endereco/v1#dataAtualizacao"
+        "EnderecoCredential": "https://credenciaisverificaveis.gestao.gov.br/contexts/endereco/v1#EnderecoCredential",
+        "logradouro": "https://credenciaisverificaveis.gestao.gov.br/contexts/endereco/v1#logradouro",
+        "numero": "https://credenciaisverificaveis.gestao.gov.br/contexts/endereco/v1#numero",
+        "bairro": "https://credenciaisverificaveis.gestao.gov.br/contexts/endereco/v1#bairro",
+        "municipio": "https://credenciaisverificaveis.gestao.gov.br/contexts/endereco/v1#municipio",
+        "complemento": "https://credenciaisverificaveis.gestao.gov.br/contexts/endereco/v1#complemento",
+        "uf": "https://credenciaisverificaveis.gestao.gov.br/contexts/endereco/v1#uf",
+        "cep": "https://credenciaisverificaveis.gestao.gov.br/contexts/endereco/v1#cep",
+        "latitude": "https://credenciaisverificaveis.gestao.gov.br/contexts/endereco/v1#latitude",
+        "longitude": "https://credenciaisverificaveis.gestao.gov.br/contexts/endereco/v1#longitude",
+        "pinbr": "https://credenciaisverificaveis.gestao.gov.br/contexts/endereco/v1#pinbr",
+        "dataAtualizacao": "https://credenciaisverificaveis.gestao.gov.br/contexts/endereco/v1#dataAtualizacao"
       }
     }
